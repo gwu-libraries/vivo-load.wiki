@@ -7,3 +7,4 @@ Notes on Lyterati data:
 * [Academic appointment](AcademicAppointment)
 * [Research](Research)
 * [Education](Education)
+* [Courses](Courses)
