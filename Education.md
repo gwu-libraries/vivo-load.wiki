@@ -12,3 +12,4 @@ Degree conferring education
 * The Major is taken from _Program_ if _Major_ is not provided.
 * _Degree Type_ is ignored.
 * _Additional Details_ is ignored.
+* The data in _Degree_ is uncontrolled.  An Award Degree is created for each unique value of _Degree_ (rather than mapping to VIVO's Award Degree instances.
