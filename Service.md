@@ -1,8 +1,6 @@
 Service data
 ------------
 
-So far, only professional membership, editorial service, and awards are handled.
-
 Committees, consulting, and other service will not be processed.
 
 Professional membership
@@ -25,3 +23,9 @@ Awards
 ======
 * _Title_ is used as the name of the Award.  Some of this data is inconsistent (e.g., "Awarded the title of Senior Research Fellow").
 * _Service Name_ is modeled as the name of the Organization conferred the award. The values in this field are inconsistent (e.g., "Doctorate Research, University of Toronto" and "Ultrasound Detection System for Shoe Explosive").
+
+Presentations
+=============
+* _Title_ is used as the name of the Presentation.
+* _Service Name_ is used as the name of the Conference.  Many of the values are not conferences.
+* _Collaborators_ has some values, but is ignored.
