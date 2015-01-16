@@ -2,7 +2,7 @@ Faculty data
 ------------
 
 * _Faculty ID_ is used as an identifier for a faculty.  _Faculty ID_ is available in all of the other tables.
-* VIVO associates people with Departments via Academic Appointments.  Thus, _College Name_ and _Department Name_ are not used to associate faculty with departments.  However, Departments and Colleges are created from _College Name_ and _Department Name_.
+* VIVO associates people with Departments via Academic Appointments.  Thus, _College Name_ and _Department Name_ are not used to associate faculty with departments.  However, Departments and Colleges are created from _College Name_ and _Department Name_. Extending the ontology for Home Department can be considered.  (See, for example, http://vivo.ufl.edu.)
 * _Personal Statement_ is sparsely populated.
 * The data in _Room Number_ is uncontrolled (e.g., "601 U", "601U", "601-U", "Suite 601U").
 * The data in _Building Name_ is uncontrolled (e.g., "Funger Hall", "Funger").
