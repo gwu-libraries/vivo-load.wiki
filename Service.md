@@ -3,6 +3,8 @@ Service data
 
 Committees, consulting, and other service will not be processed.
 
+**Need to find/create mapping for media appearances.**
+
 Professional membership
 =======================
 * _Service Name_ are modeled as Organizations.
