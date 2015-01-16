@@ -1,7 +1,9 @@
 Service data
 ------------
 
-So far, only professional membership and editorial service is handled.
+So far, only professional membership, editorial service, and awards are handled.
+
+Committees, consulting, and other service will not be processed.
 
 Professional membership
 =======================
@@ -19,3 +21,7 @@ Editorial service
 * _Contribution Type_ is ignored.
 * Entries without a _Service Name_ or _Position CD_ are ignored.
 
+Awards
+======
+* _Title_ is used as the name of the Award.  Some of this data is inconsistent (e.g., "Awarded the title of Senior Research Fellow").
+* _Service Name_ is modeled as the name of the Organization conferred the award. The values in this field are inconsistent (e.g., "Doctorate Research, University of Toronto" and "Ultrasound Detection System for Shoe Explosive").
