@@ -3,9 +3,10 @@ VIVO load
 
 Notes on Lyterati data:
 
-* [Faculty](Faculty)
 * [Academic appointment](AcademicAppointment)
-* [Research](Research)
-* [Education](Education)
+* [Administrative appointment](AdminAppointment)
 * [Courses](Courses)
+* [Education](Education)
+* [Faculty](Faculty)
+* [Research](Research)
 * [Service](Service)
