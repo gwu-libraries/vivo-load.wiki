@@ -1,7 +1,7 @@
 Research data
 -------------
 
-So far, only books, academic articles, and grants are handled.
+So far, only books, academic articles, patents, and grants are handled.
 
 Documents
 =====
@@ -16,6 +16,13 @@ Documents
 
 ###Academic articles
 * Academic articles have a _Research Group CD_ of LIT_PUBLICATION and _Research Group CD_ of GW_RESEARCH_TYPE_CD1.  Other values of _Research Group CD_ are not handled.
+
+Patents
+=======
+* The faculty is added as assignee of the Patent.
+* _Title_ is used as the label of the Patent.
+* When present, _Patent_ is used as the patent number.
+* Only patents with a _Patent Status CD_ of "GW_PATENT_STATUS_CD1" (Accepted) are used.  All others (Submitted, Pending, Other, and blank) are ignored.
 
 Grants
 ======
