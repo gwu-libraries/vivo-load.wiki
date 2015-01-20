@@ -15,7 +15,7 @@ Documents
 * Books have a _Research Group CD_ of LIT_BOOK.  All books are mapped to Book, regardless of _Contribution Type_.
 
 ###Academic articles
-* Academic articles have a _Research Group CD_ of LIT_PUBLICATION and _Research Group CD_ of GW_RESEARCH_TYPE_CD1.  Other values of _Research Group CD_ are not handled.
+* Academic articles have a _Research Group CD_ of LIT_PUBLICATION and _Research Group CD_ of GW_RESEARCH_TYPE_CD1 (refereed article) and GW_RESEARCH_TYPE_CD8 (other).  Other values of _Research Group CD_ are not handled.
 
 Patents
 =======
