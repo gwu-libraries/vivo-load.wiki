@@ -29,6 +29,6 @@ Grants
 * Based on _Grant Status CD_, only awarded or closed grants are included.
 * The faculty is added as assigned a Role on the Grant based on _Grant Role CD_.  No other collaborators on the grant are known.
 * _Contribution Type CD_ is ignored.
-* When present, _Contribution Start Year_ and _Contribution Start Month_ are used as the Start of the DateTimeInterval of the Grant.  _Contribution End Year_ and _Contribution End Month_ are always blank.
+* When present, _Award Begin Date_ and _Award End Date_ are used as the interval of the Grant.
 * _Award Amount_ is uncontrolled, but is normalized by extracting only digits.
 * __No other information about the Grant is known__.  This includes critical metadata like the organization that awarded the grant.
