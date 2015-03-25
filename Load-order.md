@@ -3,7 +3,7 @@ The following is the recommended order to perform loads:
 1.  b_demographic
 2.  b_organization
 3.  b_emplappt
-4.  b_acadappt
+4.  b_acadappt with --skip-appt
 5.  l_faculty
 6.  l_academic_appointment
 7.  l_admin_appointment
